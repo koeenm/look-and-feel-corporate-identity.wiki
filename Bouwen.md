@@ -36,3 +36,5 @@ Zo hebben we een :root waar allerlei kleuren in staan;
   }
 ```
 Dit is handig omdat we nu op een punt bovenin het css bestand alle kleuren en basis properties hebben staan, zodat het duidelijk en overzichtelijk is en daarbij is het heel makkelijk om aanpassingen te maken, aangezien je nu maar op 1 plek iets hoeft aan te passen wat verder effect op je hele site heeft. Wat werken een stuk efficienter maakt.
+
+Ook in het 'css nesten' voorbeeld zijn het gebruik van custom properties te zien.
