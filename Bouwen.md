@@ -5,19 +5,20 @@ Om een gestructureerde css te verkrijgen maken we gebruik van conventies en cust
 ### CSS nesten
 Bij css nesten kan je ervoor zorgen dat je in een keer een heel deel van je css kan 'collapsen' hier een voorbeeld: 
 ``` CSS 
-section.marketplace { 
-    & h3 {
-        font-family: var(--mainFont);
-        font-weight: lighter;
-    }
+.marketplace { 
+  & {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 
-
-    & h3:focus-within {
-        color: var(--tertiaireKleur);
-    }
+  & h3 {
+    font-family: var(--main-font);
+    font-weight: lighter;
+  }
 }
 ```
-In dit stukje is te zien dat de h3 in de class 'marketplace' is genest. Dit maakt het overzichtelijker en je treedt minder in herhaling op. Anders zou je telkens weer 'section.marketplace' moeten opschrijven en nu hoeft dat niet. Ook zit de 'h3' in de 'section.marketplace' waardoor je met een klik op de knop de hele css van 'section.marketplace' dicht kan klappen.
+In dit stukje is te zien dat de h3 in de class 'marketplace' is genest. Dit maakt het overzichtelijker en je treedt minder in herhaling op. Anders zou je telkens weer '.marketplace' moeten opschrijven en nu hoeft dat niet. Ook zit de 'h3' in de '.marketplace' waardoor je met een klik op de knop de hele css van '.marketplace' dicht kan klappen.
 
 ### Conventies
 
@@ -38,3 +39,16 @@ Zo hebben we een :root waar allerlei kleuren in staan;
 Dit is handig omdat we nu op een punt bovenin het css bestand alle kleuren en basis properties hebben staan, zodat het duidelijk en overzichtelijk is en daarbij is het heel makkelijk om aanpassingen te maken, aangezien je nu maar op 1 plek iets hoeft aan te passen wat verder effect op je hele site heeft. Wat werken een stuk efficienter maakt.
 
 Ook in het 'css nesten' voorbeeld zijn het gebruik van custom properties te zien.
+
+Om te zorgen dat we goed weten waar andere mee bezig zijn en waar je dus niet aan moet of hoeft te komen communiceren we dit via whatsapp maar zetten we dit ook als opmerkingen in het bestand waarin we werken;
+```CSS
+/*
+dit moet nog gebeuren voor footer:
+- typgografie
+- kleuren 
+- eventueel aanpassingen gebasseerd op feedback/suggesties 
+- streepje onder h4 nog aanpassen
+*/
+```
+
+ook gebruiken we zulke opmerkingen om aan te geven waar een stuk css begint en eindigt
