@@ -22,7 +22,8 @@ In dit stukje is te zien dat de h3 in de class 'marketplace' is genest. Dit maak
 
 Nog een voorbeeld:
 
-```CSS nav {
+```CSS 
+ nav {
     & h1 {
       margin-right: auto;
     }
@@ -32,7 +33,7 @@ Nog een voorbeeld:
       justify-content: space-between;
       align-items: center;
       list-style: none;
-    } 
+    }
 ```
 
 ### Conventies
