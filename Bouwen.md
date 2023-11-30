@@ -36,6 +36,8 @@ Nog een voorbeeld:
     }
 ```
 
+Deze nav heeft css van regel 147 tot en met regel 184. Dat is best veel en best veel scrollwerk om naar het volgende stukje css te gaan. Doordat ik deze nav heb genest kan ik het volledig sluiten, en ga ik van regel 147 gelijk naar regel 185, naar mijn volgende stukje css. Wat het een stuk overzichtelijker en sneller maakt wanneer ik of mijn teamgenoten met iets anders aan de slag gaan.
+
 ### Conventies
 
 Daarnaast maken we gebruik van conventies, om te voorkomen dat alle css er verschillend uit ziet, en zodat je duidelijke structuur hebt. Zo gebruiken we Engelse naamgeving en schrijven we class namen met kebab-case, dus dat er een streepje als spatie staat.
