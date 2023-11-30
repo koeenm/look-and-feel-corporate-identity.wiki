@@ -27,6 +27,8 @@ Ideeen van dingen die we kunnen maken zijn een overview van een aantal initiatie
 
 Ook kunnen we een stappenplan gaan maken, waarin uitgelegd staat hoe je je kan aanmelden voor een initiatief, omdat dit voor veel mensen nog onduidelijk is.
 
+Daarnaast willen we het menu op de mobiele versie van de site werkende te krijgen.
+
 ## Notities
 
 notities
