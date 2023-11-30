@@ -42,6 +42,10 @@ Deze nav heeft css van regel 147 tot en met regel 184. Dat is best veel en best 
 
 Daarnaast maken we gebruik van conventies, om te voorkomen dat alle css er verschillend uit ziet, en zodat je duidelijke structuur hebt. Zo gebruiken we Engelse naamgeving en schrijven we class namen met kebab-case, dus dat er een streepje als spatie staat.
 
+``` HTML
+        <div class="hamburger-menu">
+``` 
+
 ### Custom Properties
 
 Ook maken we gebruik custom properties.
