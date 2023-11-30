@@ -13,3 +13,5 @@ In de ontwerp fase verdiepen we ons meer in de 'gezocht' en 'aangeboden' knoppen
 ### Huisstijl
 
 Deze sprint hebben we gewerkt aan het maken van een huisstijl, zodat we een centraal thema hebben waar we allemaal aan voldoen. Dit zorgt ervoor dat er geen verwarring ontstaat als het gaat om de kleuren, typografie etc.
+
+Link naar de living styleguide: https://itsvalyria.github.io/look-and-feel-living-styleguide/ . Hierin staat onze huisstijl.
