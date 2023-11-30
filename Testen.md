@@ -35,6 +35,8 @@ Als laatste probleem waren de headers niet op goede volgorde. Zo gingen we van e
 De tab test door de site is goed verlopen, je kan via alle bruikbare elementen op de website door de hele site heen tabben, dit zorgt ervoor dat mensen die geen beschikking hebben tot een muis nog steeds vloeiend de hele site kunnen gebruiken zonder enig probleem. Het enige wat we nog kunnen aanpassen is de focus state, op dit moment hebben we de standaard vorm en blauwe kleur die je browser automatisch in stelt. 
 We kunnen hiervan de opmaak mooier maken, door bijvoorbeeld een solide kleur te gebruiken en een andere kleur dat meer bij onze site past te gebruiken.
 
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/acd0aa6d-9d12-47aa-bcf8-a7613fb95ffd)
+
 ## Browsers 
 
 Het viel ons op dat de site, op dit moment nog, niet werkt op Safari, maar wel op bijvoorbeeld Chrome en Firefox. Dit komt doordat we onze css heb genest, en dit nog niet volledig word ondersteund op Safari. Hier moeten we nog goed naar kijken om dit probleem op te lossen.
