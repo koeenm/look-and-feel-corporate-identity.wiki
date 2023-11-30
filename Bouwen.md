@@ -20,6 +20,22 @@ Bij css nesten kan je ervoor zorgen dat je in een keer een heel deel van je css 
 ```
 In dit stukje is te zien dat de h3 in de class 'marketplace' is genest. Dit maakt het overzichtelijker en je treedt minder in herhaling op. Anders zou je telkens weer '.marketplace' moeten opschrijven en nu hoeft dat niet. Ook zit de 'h3' in de '.marketplace' waardoor je met een klik op de knop de hele css van '.marketplace' dicht kan klappen.
 
+Nog een voorbeeld:
+
+```CSS] nav {
+    & h1 {
+      margin-right: auto;
+    }
+  
+    & ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+  
+```
+
 ### Conventies
 
 Daarnaast maken we gebruik van conventies, om te voorkomen dat alle css er verschillend uit ziet, en zodat je duidelijke structuur hebt. Zo gebruiken we Engelse naamgeving en schrijven we class namen met kebab-case, dus dat er een streepje als spatie staat.
