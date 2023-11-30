@@ -54,3 +54,45 @@ dit moet nog gebeuren voor footer:
 ook gebruiken we zulke opmerkingen om aan te geven waar een stuk css begint en eindigt
 
 ### Responsive website
+
+Voorheen zijn we telkens begonnen met het bouwen van een website op een desktop scherm, om het daarna te verkleinen naar een telefoon scherm. Deze keer daarentegen zijn we begonnen met mobile first de website bouwen. Hierdoor is het een stuk makkelijker te bedenken wat de belangrijkere dingen zijn die je op telefoon wilt laten zien, en informatie die van minder belang is is bijvoorbeeld wel te zien op een groter, desktop, scherm.
+
+We hebben gebruik gemaakt van verschillende media queries, zodat sommige plaatjes en teksten niet te zien zijn op een mobiel scherm, daarbij is het navigatie systeem anders op mobiel dan op desktop. Zo is er een hamburger menu op mobiel scherm:
+
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/65e5c4ce-59f5-4f30-aff0-ec617ae043f3)
+
+``` CSS 
+/* Basisstijlen voor mobiel */
+.hamburger-menu {
+  display: block;
+}
+```
+
+``` CSS
+@media screen and (min-width: 630px) {
+  /* Verberg het hamburgermenu op tablet/desktop */
+  .hamburger-menu {
+    display: none;
+  }
+```
+
+Doordat de minimale schermwijdte op 630px staat, zorgt dit ervoor dat de actie die op het hamburger menu staat pas van toepassing is wanneer de minimale wijdte van het scherm 630px is. Wanneer dit het geval is dan zal het hamburger menu verdwijnen.
+
+Terwijl op desktop dit menu een naast elkaar staand menu is.
+
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/c83b5cb6-1cfa-4ed8-a7c3-d08e6d8c6caa)
+
+```CSS
+  & ul {
+    display: none;
+  }
+```
+
+Het naast elkaar staande menu staat standaar op display: none; wat er voor zorgt dat deze standaard niet te zien is, maar wanneer de scherm wijdte groter is dan 630px is dan zal deze te zien zijn.
+
+Ook verschilt de footer bij verandering van de breedte van het scherm. Op mobiel scherm is alles in de footer onder elkaar gedeeld, maar wanneer je op een groot scherm de website gebruikt, zal de content van de footer over de breedte verspreid zijn.
+
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/54912d89-589e-477c-b6ba-6d2576796cfe)
+
+![image](https://github.com/koeenm/look-and-feel-corporate-identity/assets/144009715/2568ecd3-76ff-4421-988a-9173fbf995ba)
+
