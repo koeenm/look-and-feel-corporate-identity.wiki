@@ -52,3 +52,5 @@ dit moet nog gebeuren voor footer:
 ```
 
 ook gebruiken we zulke opmerkingen om aan te geven waar een stuk css begint en eindigt
+
+### Responsive website
