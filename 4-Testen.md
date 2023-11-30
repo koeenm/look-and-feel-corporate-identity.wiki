@@ -30,6 +30,10 @@ Als laatste probleem waren de headers niet op goede volgorde. Zo gingen we van e
                     <p><h2>Over De Hallen Amsterdam</h2>
 ```
 
+## Kleur en contrast test
+
+///
+
 ## Tab test
 
 De tab test door de site is goed verlopen, je kan via alle bruikbare elementen op de website door de hele site heen tabben, dit zorgt ervoor dat mensen die geen beschikking hebben tot een muis nog steeds vloeiend de hele site kunnen gebruiken zonder enig probleem. Het enige wat we nog kunnen aanpassen is de focus state, op dit moment hebben we de standaard vorm en blauwe kleur die je browser automatisch in stelt. 
