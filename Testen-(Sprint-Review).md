@@ -21,6 +21,12 @@ Voor de algemene feedback hebben we gehoord dat ouderen, en mensen over het alge
 
 Op donderdag 21 december gaan we met zijn allen naar De Hallen toe in West, zodat we daar onze feedback kunnen krijgen. En daarbij mensen vanuit de doelgroep onze website kunnen laten testen. Hierdoor weten we heel goed hoe toegankelijk onze website is voor de mensen voor wie onze site bedoeld zijn.
 
+Wat we voor komende sprint willen afmaken gaan we met zijn drieen bij elkaar zitten om een plan te maken voor komende periode, en een taakverdeling maken.
+
+Ideeen van dingen die we kunnen maken zijn een overview van een aantal initiatieven die er al zijn, we hebben nu namelijk meer informatie over deze initiatieven dus kunnen we dit mooi toevoegen. Daarbij kunnen we de aangeboden en gezochte 'services' alvast een beetje aanvullen, zodat mensen alvast een goed idee hebben wat we hiermee willen bereiken.
+
+Ook kunnen we een stappenplan gaan maken, waarin uitgelegd staat hoe je je kan aanmelden voor een initiatief, omdat dit voor veel mensen nog onduidelijk is.
+
 ## Notities
 
 notities
