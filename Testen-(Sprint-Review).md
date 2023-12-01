@@ -23,13 +23,13 @@ Op donderdag 21 december gaan we met zijn allen naar De Hallen toe in West, zoda
 
 Wat we voor komende sprint willen afmaken gaan we met zijn drieen bij elkaar zitten om een plan te maken voor komende periode, en een taakverdeling maken.
 
-Ideeen van dingen die we kunnen maken zijn een overview van een aantal initiatieven die er al zijn, we hebben nu namelijk meer informatie over deze initiatieven dus kunnen we dit mooi toevoegen. 
+* Ideeen van dingen die we kunnen maken zijn een overview van een aantal initiatieven die er al zijn, we hebben nu namelijk meer informatie over deze initiatieven dus kunnen we dit mooi toevoegen. 
 
-Daarbij kunnen we de aangeboden en gezochte 'services' alvast een beetje aanvullen, zodat mensen alvast een goed idee hebben wat we hiermee willen bereiken.
+* Daarbij kunnen we de aangeboden en gezochte 'services' alvast een beetje aanvullen, zodat mensen alvast een goed idee hebben wat we hiermee willen bereiken.
 
-Ook kunnen we een stappenplan gaan maken, waarin uitgelegd staat hoe je je kan aanmelden voor een initiatief, omdat dit voor veel mensen nog onduidelijk is.
+* Ook kunnen we een stappenplan gaan maken, waarin uitgelegd staat hoe je je kan aanmelden voor een initiatief, omdat dit voor veel mensen nog onduidelijk is.
 
-Daarnaast willen we het menu op de mobiele versie van de site werkende te krijgen.
+* Daarnaast willen we het menu op de mobiele versie van de site werkende te krijgen.
 
 ## Notities
 
