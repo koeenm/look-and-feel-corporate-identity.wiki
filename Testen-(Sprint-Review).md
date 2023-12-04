@@ -11,7 +11,7 @@ De basis van onze site is hartstikke goed en het ziet er erg leuk en uitnodigend
 
 Myrna maakte duidelijk dat vrijwilligers actieve burgers zijn, dit is omdat vrijwilligers als een negatieve naam worden gezien. 
 
-We hebben op onze homepagina een google maps kaart, het leek ons een leuk idee om op deze kaart de plekken van initiatieven te weergeven, toen vertelde Myrna over de site HvA in de Sta. Waarin dit heel goed is weergeven, maar dan met HvA locaties.
+We hebben op onze homepagina een google maps kaart, het leek ons een leuk idee om op deze kaart de plekken van initiatieven te weergeven, toen vertelde Myrna over de site HvA in de Stad. Waarin dit heel goed is weergeven, maar dan met HvA locaties.
 
 Verder heeft ze een lijstje met 12 initiatieven die we kunnen gebruiken op onze site gegeven, deze initiatieven hebben ook meer informatie over de initiatieven wat ervoor zorgt dat we het goed en mooi kunnen opvullen.
 
